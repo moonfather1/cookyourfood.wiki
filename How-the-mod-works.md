@@ -17,7 +17,17 @@ zombie flesh is in ***severe*** category. expect poison, blindness, etc., often 
 
 things like pumpkin pie (not cookable and not in any of the 4 tags above) is not affected by this mod.
 
-### technicalities
+### gameplay
+
+when the player eats raw food, a set of effects is chosen and applied to the player, for example 60s of weakness plus 10s of hunger.
+
+those effects are read from a json file in config directory; that file can be altered by players (or server owners in multiplayer situation); see the next page for structure.
+
+### caching
+
+picked effects are remembered temporarily.
+
+for example you eat a raw mutton, first time in this play session. a set of effects is randomly chosen and you get 60s of slowness, 60s of weakness and 15s of hunger (for example). now you eat another piece. this time, we don't randomly choose another set (which would likely be other effects). we just increase time of existing effects. for the next 30 minutes, raw mutton gives you that set of effects every time.
 
 
 Next: [how to customize effects](https://github.com/moonfather1/cookyourfood/wiki/How-to-customize-effects)...
